@@ -1,0 +1,5 @@
+# Optional heavy Hugging Face / PyTorch dependencies for semantic embeddings
+# Recommended on Python 3.12+ (Render, Railway, Docker, or GPU/CPU cloud hosts)
+sentence-transformers>=3.0.0
+torch>=2.2.0
+transformers>=4.41.0

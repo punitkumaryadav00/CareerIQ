@@ -1,0 +1,17 @@
+[project]
+name = "careeriq-backend"
+version = "1.0.0"
+description = "CareerIQ - AI-Powered Career Intelligence & Job Matching Platform API"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
